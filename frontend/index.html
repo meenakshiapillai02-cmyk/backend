@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LocationLens AI</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <h1>📍 LocationLens AI</h1>
+  <p>Your Smart Notebook + Location + Reminders</p>
+
+  <!-- Add Note -->
+  <div class="card">
+    <h2>Add New Note</h2>
+    <input id="item_name" placeholder="Title - e.g. Buy milk">
+    <input id="desc" placeholder="Description">
+    <input id="category" placeholder="Category - shopping / study">
+    <button onclick="addNote()">Add Note</button>
+  </div>
+
+  <!-- Location -->
+  <div class="card">
+    <h2>📍 My Location</h2>
+    
+    <button onclick="getLocation()">Get My GPS Location</button>
+    <p id="locText">Location not set yet</p>
+    <button onclick="getShops()">Find Nearby Shops</button>
+    <div id="shops"></div>
+  </div>
+
+  <!-- All Notes -->
+  <div class="card">
+    <h2>📒 My Notes</h2>
+    <input type="text" id="search" placeholder="Search notes..." onkeyup="searchNotes()">
+    <button onclick="loadNotes()">Refresh Notes</button>
+    <div id="notesList"></div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
